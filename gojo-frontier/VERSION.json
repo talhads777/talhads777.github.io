@@ -1,0 +1,20 @@
+{
+  "product":"LXFFY PWA",
+  "version":"2.6.2",
+  "lineage":"GOJO Frontier PWA 2.6.1 with LXFFY product identity, refreshed visual system and cache-isolated release",
+  "release_date":"2026-12-25",
+  "release_channel":"candidate-public-static-pwa",
+  "source_of_truth":"talhads777/talhads777.github.io/gojo-frontier",
+  "native_android_included":false,
+  "ios_ipa_included":false,
+  "server_deployment_included":false,
+  "credential_policy":"tab-memory-only; never persisted by the PWA",
+  "remote_provider_boundary":"authenticated GOJO Core Provider Fabric only",
+  "approval_semantics":"decision-recording-only; no execution capability",
+  "service_worker_policy":"cache only same-origin owned shell assets; never API responses or provider traffic",
+  "pwa_update_policy":"foreground update check; service-worker swap; user-controlled reload; no background execution guarantee",
+  "server_update_policy":"not implemented or deployed; separate signed Termux updater required",
+  "agent_update_policy":"not implemented or deployed; signed capability-pack registry required",
+  "branding":"LXFFY is the PWA product identity; GOJO Frontier remains the runtime lineage and GOJO Core service identity",
+  "deployment_format":"gzip-compressed same-origin application payload bootstrapped by a small HTML entrypoint"
+}
