@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "LXFFY",
+  "short_name": "LXFFY",
+  "description": "LXFFY: your personal, local-first intelligence companion, powered by GOJO Frontier.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b18",
+  "theme_color": "#090b18",
+  "categories": ["productivity", "utilities"],
+  "icons": [
+    {"src":"icon-180.png","sizes":"180x180","type":"image/png","purpose":"any"},
+    {"src":"icon-512.png","sizes":"512x512","type":"image/png","purpose":"any maskable"}
+  ]
+}
