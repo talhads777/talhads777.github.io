@@ -1,0 +1,149 @@
+{
+  "schema": "gojo.lxffy.theme-presets.v1",
+  "product": "LXFFY",
+  "version": "2.7.0",
+  "copyright_note": "Original color palettes inspired by character form themes; no One Piece artwork or official marks included.",
+  "presets": {
+    "east_blue": {
+      "label": "East Blue · Straw Hat classic",
+      "bg": "#10151d",
+      "panel": "#202a35",
+      "panel2": "#2b3948",
+      "line": "#647789",
+      "text": "#f7f8fa",
+      "muted": "#aebdca",
+      "accent": "#e23b35",
+      "hue": 5
+    },
+    "gear2": {
+      "label": "Gear Second · steam & crimson",
+      "bg": "#1a0b12",
+      "panel": "#321421",
+      "panel2": "#49202d",
+      "line": "#9b4357",
+      "text": "#fff2f3",
+      "muted": "#d7a7b0",
+      "accent": "#ff365d",
+      "hue": 347
+    },
+    "gear3": {
+      "label": "Gear Third · giant impact",
+      "bg": "#10101b",
+      "panel": "#20213a",
+      "panel2": "#303457",
+      "line": "#737ca9",
+      "text": "#f4f3ff",
+      "muted": "#b4b8d8",
+      "accent": "#a78bfa",
+      "hue": 258
+    },
+    "boundman": {
+      "label": "Gear Fourth · Boundman",
+      "bg": "#180d12",
+      "panel": "#30151e",
+      "panel2": "#49202a",
+      "line": "#a84c52",
+      "text": "#fff4ee",
+      "muted": "#d6aaa2",
+      "accent": "#ff594f",
+      "hue": 5
+    },
+    "tankman": {
+      "label": "Gear Fourth · Tankman",
+      "bg": "#10151b",
+      "panel": "#1e2b35",
+      "panel2": "#2b3d4b",
+      "line": "#6e8797",
+      "text": "#f2f7fa",
+      "muted": "#afc1ca",
+      "accent": "#f0b44a",
+      "hue": 39
+    },
+    "snakeman": {
+      "label": "Gear Fourth · Snakeman",
+      "bg": "#100d1c",
+      "panel": "#211a37",
+      "panel2": "#302451",
+      "line": "#7864a6",
+      "text": "#f8f3ff",
+      "muted": "#c0b1dc",
+      "accent": "#a98cff",
+      "hue": 258
+    },
+    "gear5": {
+      "label": "Gear Fifth · Warrior of Liberation",
+      "bg": "#10131c",
+      "panel": "#202a3b",
+      "panel2": "#2c3a50",
+      "line": "#8d9db3",
+      "text": "#ffffff",
+      "muted": "#c3d0df",
+      "accent": "#f7f7f2",
+      "hue": 185
+    },
+    "thousand_sunny": {
+      "label": "Thousand Sunny · open sea",
+      "bg": "#071821",
+      "panel": "#103040",
+      "panel2": "#17445a",
+      "line": "#3b8299",
+      "text": "#edfbff",
+      "muted": "#9fcbd9",
+      "accent": "#ffd166",
+      "hue": 43
+    }
+  },
+  "customization": {
+    "accent_hue": {
+      "min": 0,
+      "max": 360,
+      "step": 1
+    },
+    "interface_scale": {
+      "min": 0.9,
+      "max": 1.2,
+      "step": 0.025
+    },
+    "bubble_style": [
+      "soft",
+      "capsule",
+      "comic",
+      "sharp"
+    ],
+    "chat_opacity": {
+      "min": 0.35,
+      "max": 0.98,
+      "step": 0.01
+    },
+    "corner_radius": {
+      "min": 0,
+      "max": 28,
+      "unit": "px"
+    },
+    "depth_3d": {
+      "min": 0,
+      "max": 1,
+      "step": 0.05
+    },
+    "glass_blur": {
+      "min": 0,
+      "max": 24,
+      "unit": "px"
+    },
+    "ambient_animation": true,
+    "three_dimensional_effects": true,
+    "reduced_motion": true,
+    "wallpaper": {
+      "formats": [
+        "image/png",
+        "image/jpeg",
+        "image/webp",
+        "image/avif"
+      ],
+      "max_bytes": 5242880,
+      "storage": "IndexedDB Blob on device",
+      "upload": false,
+      "service_worker_cache": false
+    }
+  }
+}
