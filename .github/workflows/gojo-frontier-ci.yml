@@ -1,0 +1,33 @@
+name: Gojo root service-worker safety
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'sw.js'
+      - 'tests/root_service_worker_isolation_test.js'
+      - '.github/workflows/gojo-frontier-ci.yml'
+  pull_request:
+    paths:
+      - 'sw.js'
+      - 'tests/root_service_worker_isolation_test.js'
+      - '.github/workflows/gojo-frontier-ci.yml'
+permissions:
+  contents: read
+concurrency:
+  group: gojo-root-sw-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  root-worker-safety:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout source
+        uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5.0.0
+      - name: Set up Node.js
+        uses: actions/setup-node@a0853c24544627f65ddf259abe73b1d18a591444 # v5.0.0
+        with:
+          node-version: '22'
+      - name: Check worker syntax
+        run: node --check sw.js
+      - name: Test cache ownership and PWA subpath isolation
+        run: node tests/root_service_worker_isolation_test.js
